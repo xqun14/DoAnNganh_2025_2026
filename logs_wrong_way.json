@@ -1,0 +1,35 @@
+[
+    {
+        "id": 1882,
+        "class": "motorcycle",
+        "violation": "WRONG_WAY",
+        "time": "2026-03-29 17:24:12",
+        "frame": 2072,
+        "direction": [
+            -0.8637789008984335,
+            0.5038710255240862
+        ]
+    },
+    {
+        "id": 2049,
+        "class": "motorcycle",
+        "violation": "WRONG_WAY",
+        "time": "2026-03-29 17:24:15",
+        "frame": 2127,
+        "direction": [
+            -0.6877446479107832,
+            0.7259526839058266
+        ]
+    },
+    {
+        "id": 2060,
+        "class": "motorcycle",
+        "violation": "WRONG_WAY",
+        "time": "2026-03-29 17:24:17",
+        "frame": 2159,
+        "direction": [
+            -0.8700221858486124,
+            0.49301257198088033
+        ]
+    }
+]

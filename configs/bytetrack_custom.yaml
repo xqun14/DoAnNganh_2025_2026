@@ -1,0 +1,9 @@
+# Custom ByteTrack config for stable tracking under occlusion
+tracker_type: bytetrack
+track_high_thresh: 0.25 # (float) First-stage match threshold
+track_low_thresh: 0.1 # (float) Second-stage threshold for low-score matches
+new_track_thresh: 0.25 # (float) Start a new track if no match ≥ this
+track_buffer: 60 # (int) Frames to keep lost tracks alive; Custom increased to handle strong occlusion
+match_thresh: 0.8 # (float) Association similarity threshold (IoU/cost)
+fuse_score: True # (bool) Fuse detection score with motion/IoU for matching
+gmc_method: sparseOptFlow # Added for backwards compatibility with Ultralytics parsers that might check BoT-SORT args

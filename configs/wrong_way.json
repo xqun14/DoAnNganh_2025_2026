@@ -1,0 +1,41 @@
+{
+    "VIDEO_PATH": "data/input_02_NguocChieu.mp4",
+    "RED_LIGHT_ROI": [],
+    "YELLOW_LIGHT_ROI": [],
+    "GREEN_LIGHT_ROI": [],
+    "RED_LIGHT_ZONE": [],
+    "DETECTION_ZONE": [
+        [
+            385,
+            109
+        ],
+        [
+            614,
+            99
+        ],
+        [
+            689,
+            427
+        ],
+        [
+            765,
+            705
+        ],
+        [
+            807,
+            787
+        ],
+        [
+            2,
+            792
+        ],
+        [
+            31,
+            514
+        ]
+    ],
+    "ALLOWED_DIRECTION": [
+        0.31139172368638257,
+        -0.9502816395256848
+    ]
+}
